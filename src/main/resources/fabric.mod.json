@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "winters-endium",
+	"version": "${version}",
+	"name": "winter's endium",
+	"description": "Introduces Endium as a sidegrade for Netherite.",
+	"authors": [
+		"winnntr :3"
+	],
+	"contact": {
+		"homepage": "https://blindows.nekoweb.org/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "MIT",
+	"icon": "assets/winters-endium/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.winter.wintersendium.WintersEndium"
+		],
+		"fabric-datagen": [
+			"net.winter.wintersendium.WintersEndiumDataGenerator"
+		],
+		"client": [
+			"net.winter.wintersendium.WintersEndiumClient"
+		]
+	},
+	"mixins": [
+		"winters-endium.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.18.5",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
